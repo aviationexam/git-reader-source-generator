@@ -4,11 +4,11 @@
     "net10.0": {
       "GitReader": {
         "type": "Direct",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "RR1hNXpP0Tvebxqd2eKhaPDNeFT9JZJRwGCfRR9sVqoXz8kQ7OMkuBR7E0i5FRGUFASTviKsujRVLqIsvXwazw==",
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "KNGa3/W0Ka5rCJPTN2vvv9wsfhF7FkI+VqcZcy0D5642DcKyH+rMM/ZZqrzp8xYOmhv7dBVP7lafhy7bHNGyug==",
         "dependencies": {
-          "GitReader.Core": "1.18.0"
+          "GitReader.Core": "1.20.0"
         }
       },
       "H.Generators.Extensions": {
@@ -167,9 +167,9 @@
       },
       "GitReader.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "s5G4aYJEg3u6tMBMj1C/TI86wGcTJ3grIym2nfxAKVJq4jjElwcgmz1UsmOg2ZJP1i7AjyeZ9OlhvsJb1C+SXg=="
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "4ZBsNWrxcQy0jZXrooH0xtnl+JZ3S6IG2byecVcDk0KUeOvyKPkEuiZNbHWpG4k4moRXeX0DuMwiqwIUljg/Wg=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -561,11 +561,11 @@
     "net11.0": {
       "GitReader": {
         "type": "Direct",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "RR1hNXpP0Tvebxqd2eKhaPDNeFT9JZJRwGCfRR9sVqoXz8kQ7OMkuBR7E0i5FRGUFASTviKsujRVLqIsvXwazw==",
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "KNGa3/W0Ka5rCJPTN2vvv9wsfhF7FkI+VqcZcy0D5642DcKyH+rMM/ZZqrzp8xYOmhv7dBVP7lafhy7bHNGyug==",
         "dependencies": {
-          "GitReader.Core": "1.18.0"
+          "GitReader.Core": "1.20.0"
         }
       },
       "H.Generators.Extensions": {
@@ -724,9 +724,9 @@
       },
       "GitReader.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "s5G4aYJEg3u6tMBMj1C/TI86wGcTJ3grIym2nfxAKVJq4jjElwcgmz1UsmOg2ZJP1i7AjyeZ9OlhvsJb1C+SXg=="
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "4ZBsNWrxcQy0jZXrooH0xtnl+JZ3S6IG2byecVcDk0KUeOvyKPkEuiZNbHWpG4k4moRXeX0DuMwiqwIUljg/Wg=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -1118,11 +1118,11 @@
     "net8.0": {
       "GitReader": {
         "type": "Direct",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "RR1hNXpP0Tvebxqd2eKhaPDNeFT9JZJRwGCfRR9sVqoXz8kQ7OMkuBR7E0i5FRGUFASTviKsujRVLqIsvXwazw==",
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "KNGa3/W0Ka5rCJPTN2vvv9wsfhF7FkI+VqcZcy0D5642DcKyH+rMM/ZZqrzp8xYOmhv7dBVP7lafhy7bHNGyug==",
         "dependencies": {
-          "GitReader.Core": "1.18.0"
+          "GitReader.Core": "1.20.0"
         }
       },
       "H.Generators.Extensions": {
@@ -1297,9 +1297,9 @@
       },
       "GitReader.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "s5G4aYJEg3u6tMBMj1C/TI86wGcTJ3grIym2nfxAKVJq4jjElwcgmz1UsmOg2ZJP1i7AjyeZ9OlhvsJb1C+SXg=="
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "4ZBsNWrxcQy0jZXrooH0xtnl+JZ3S6IG2byecVcDk0KUeOvyKPkEuiZNbHWpG4k4moRXeX0DuMwiqwIUljg/Wg=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -1724,11 +1724,11 @@
     "net9.0": {
       "GitReader": {
         "type": "Direct",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "RR1hNXpP0Tvebxqd2eKhaPDNeFT9JZJRwGCfRR9sVqoXz8kQ7OMkuBR7E0i5FRGUFASTviKsujRVLqIsvXwazw==",
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "KNGa3/W0Ka5rCJPTN2vvv9wsfhF7FkI+VqcZcy0D5642DcKyH+rMM/ZZqrzp8xYOmhv7dBVP7lafhy7bHNGyug==",
         "dependencies": {
-          "GitReader.Core": "1.18.0"
+          "GitReader.Core": "1.20.0"
         }
       },
       "H.Generators.Extensions": {
@@ -1887,9 +1887,9 @@
       },
       "GitReader.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.18.0, )",
-        "resolved": "1.18.0",
-        "contentHash": "s5G4aYJEg3u6tMBMj1C/TI86wGcTJ3grIym2nfxAKVJq4jjElwcgmz1UsmOg2ZJP1i7AjyeZ9OlhvsJb1C+SXg=="
+        "requested": "[1.20.0, )",
+        "resolved": "1.20.0",
+        "contentHash": "4ZBsNWrxcQy0jZXrooH0xtnl+JZ3S6IG2byecVcDk0KUeOvyKPkEuiZNbHWpG4k4moRXeX0DuMwiqwIUljg/Wg=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
